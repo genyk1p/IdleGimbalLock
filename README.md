@@ -24,7 +24,7 @@ A Harmony prefix on `ModuleGimbal.FixedUpdate` sets the gimbal's own lock for th
 
 ## Installation
 
-- **CKAN:** search for "Idle Gimbal Lock" (once it is indexed).
+- **CKAN:** search for "Idle Gimbal Lock".
 - **By hand:** download the zip from [Releases](https://github.com/genyk1p/IdleGimbalLock/releases) and copy `GameData/IdleGimbalLock` into the game's `GameData` folder. Install Harmony 2 as well if you do not have it yet.
 
 Safe to add to or remove from an existing save: the mod adds no part modules and saves nothing.
